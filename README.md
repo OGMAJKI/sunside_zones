@@ -16,3 +16,11 @@ Lekka, nowoczesna i ostra karta dzielnicy oraz ulicy w klimacie Vice City. Bez z
 W 100% Standalone (ESX / QBCore / Qbox / custom)
 Ostre, kontrastowe NUI
 Łatwa konfiguracja kolorów, nazw stref, statusów i czasu w config.lua
+
+<img width="1672" height="941" alt="sunsidezones" src="https://github.com/user-attachments/assets/137a66e9-6e33-4004-9def-7852b199f153" />
+
+
+
+https://github.com/user-attachments/assets/a020b480-08e0-4231-ae8f-f732c57e5e37
+
+Discord: https://discord.gg/PJXUwdQS9K
