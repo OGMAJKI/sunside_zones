@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Montserrat:wght@600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: transparent;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+}
+
+.zone-card {
+    --accent: #FF4D94;       /* Vice neon pink / Róż Vice */
+    --accent-2: #FFB84D;     /* Sunset gold / Złoto zachodu */
+    --glow: rgba(255, 77, 148, 0.35);
+
+    position: fixed;
+    min-width: 300px;
+    max-width: 460px;
+    pointer-events: none;
+
+    transform: translateY(-16px);
+    opacity: 0;
+    transition:
+        opacity 0.3s ease,
+        transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.zone-card.top-center {
+    top: 38px;
+    left: 50%;
+    transform: translate(-50%, -16px);
+}
+
+.zone-card.top-center.visible {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.zone-card.top-left {
+    top: 38px;
+    left: 38px;
+}
+
+.zone-card.top-left.visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.zone-card.top-right {
+    top: 38px;
+    right: 38px;
+}
+
+.zone-card.top-right.visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.vice-accent {
+    display: none;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    padding: 12px 28px 13px 26px;
+    background:
+        linear-gradient(135deg, rgba(255, 77, 148, 0.16) 0%, rgba(16, 10, 26, 0.90) 52%, rgba(10, 12, 20, 0.94) 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    border-right: 1px solid rgba(255, 255, 255, 0.10);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.52);
+}
+
+.card-inner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent) 0%, var(--accent-2) 100%);
+    clip-path: polygon(14px 0, 20px 0, 6px 100%, 0 100%);
+}
+
+.meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 2px;
+}
+
+.status {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+}
+
+.time {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.zone-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+.street-row {
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.street-bar {
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    flex-shrink: 0;
+}
+
+.street-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(241, 245, 249, 0.88);
+}
